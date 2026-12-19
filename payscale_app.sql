@@ -1,0 +1,2 @@
+CREATE DATABASE paycycle_app;
+SHOW DATABASES;
